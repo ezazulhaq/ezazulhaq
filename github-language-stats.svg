@@ -10,31 +10,31 @@
         <g transform="translate(25, 40)">
             <text x="0" y="10" style="font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ffffff;">Jupyter Notebook</text>
             <text x="220" y="10" style="font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9ca3af;">50.3%</text>
-            <rect x="0" y="20" width="75.38909613278486" height="8" rx="4" fill="#DA5B0B" />
+            <rect x="0" y="20" width="75.38929904151276" height="8" rx="4" fill="#DA5B0B" />
         </g>
         
         <g transform="translate(25, 75)">
             <text x="0" y="10" style="font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ffffff;">TypeScript</text>
             <text x="220" y="10" style="font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9ca3af;">16.2%</text>
-            <rect x="0" y="20" width="24.318700984494146" height="8" rx="4" fill="#3178c6" />
+            <rect x="0" y="20" width="24.318766437947417" height="8" rx="4" fill="#3178c6" />
         </g>
         
         <g transform="translate(25, 110)">
             <text x="0" y="10" style="font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ffffff;">HTML</text>
             <text x="220" y="10" style="font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9ca3af;">13.6%</text>
-            <rect x="0" y="20" width="20.352096858016157" height="8" rx="4" fill="#e34c26" />
+            <rect x="0" y="20" width="20.35174791244644" height="8" rx="4" fill="#e34c26" />
         </g>
         
         <g transform="translate(25, 145)">
             <text x="0" y="10" style="font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ffffff;">Java</text>
             <text x="220" y="10" style="font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9ca3af;">10.2%</text>
-            <rect x="0" y="20" width="15.273853723490152" height="8" rx="4" fill="#b07219" />
+            <rect x="0" y="20" width="15.273894832859916" height="8" rx="4" fill="#b07219" />
         </g>
         
         <g transform="translate(25, 180)">
             <text x="0" y="10" style="font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ffffff;">JavaScript</text>
             <text x="220" y="10" style="font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9ca3af;">4.6%</text>
-            <rect x="0" y="20" width="6.841892971128749" height="8" rx="4" fill="#f1e05a" />
+            <rect x="0" y="20" width="6.8419113859907155" height="8" rx="4" fill="#f1e05a" />
         </g>
         
     </svg>
